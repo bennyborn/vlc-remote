@@ -1,0 +1,50 @@
+<resources>
+    <!-- Notification -->
+    <string name="channel_playback">Wiedergabe</string>
+    <string name="channel_playback_description">Steuerung von VLC am PC</string>
+    <string name="status_playing">VLC am PC</string>
+    <string name="status_paused">Pausiert · VLC am PC</string>
+    <string name="status_ended">Beendet · VLC am PC</string>
+
+    <!-- Actions (buttons, notification, accessibility) -->
+    <string name="action_play">Abspielen</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_previous">Vorherige Folge</string>
+    <string name="action_next">Nächste Folge</string>
+    <string name="action_rewind_10">10 Sekunden zurück</string>
+    <string name="action_forward_10">10 Sekunden vor</string>
+    <string name="action_volume_down">Leiser</string>
+    <string name="action_volume_up">Lauter</string>
+    <string name="action_settings">Einstellungen</string>
+
+    <!-- Connection -->
+    <string name="connection_connected">Verbunden · %1$s</string>
+    <string name="connection_connecting">Verbinde mit %1$s …</string>
+    <string name="connection_unreachable">%1$s nicht erreichbar</string>
+    <string name="connection_not_configured">Nicht eingerichtet</string>
+    <string name="error_wrong_password">Falsches Passwort</string>
+    <string name="error_pc_unreachable">PC nicht erreichbar</string>
+    <string name="hint_unreachable">Läuft VLC mit aktiviertem Webinterface?\nSind PC und Handy im selben WLAN?</string>
+    <string name="hint_wrong_password">Passwort in den Einstellungen prüfen (Zahnrad oben rechts).</string>
+    <string name="hint_not_configured">Tippe oben rechts aufs Zahnrad.</string>
+
+    <!-- Main screen and short messages -->
+    <string name="nothing_open">Nichts geöffnet</string>
+    <string name="message_nothing_open">In VLC ist gerade keine Datei geöffnet</string>
+    <string name="message_no_next">Keine nächste Folge im Ordner</string>
+    <string name="message_no_previous">Keine vorherige Folge im Ordner</string>
+    <string name="message_vlc_not_responding">VLC antwortet nicht</string>
+
+    <!-- Settings dialog -->
+    <string name="settings_title">Verbindung zu VLC</string>
+    <string name="settings_host">IP-Adresse des PCs</string>
+    <string name="settings_host_placeholder">z.B. 192.168.178.20</string>
+    <string name="settings_port">Port</string>
+    <string name="settings_password">Passwort</string>
+    <string name="settings_auto_show">Benachrichtigung automatisch</string>
+    <string name="settings_auto_show_summary">Prüft alle 15 Minuten im WLAN, ob VLC etwas geöffnet hat.</string>
+    <string name="settings_battery_exemption">Akku-Optimierung für die App ausschalten (nötig, damit sie im Hintergrund erscheinen darf)</string>
+    <string name="settings_vlc_setup">In VLC: Werkzeuge → Einstellungen → unten „Alle“ → Schnittstelle → Hauptschnittstellen → „Web“ anhaken. Darunter bei „Lua“ das Passwort setzen. Dann VLC neu starten.</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+</resources>

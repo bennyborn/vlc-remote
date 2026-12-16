@@ -1,0 +1,4 @@
+<resources>
+    <!-- Same orange as the accent colour in the app -->
+    <color name="ic_launcher_background">#FFFF9800</color>
+</resources>

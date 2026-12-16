@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name" translatable="false">VLC Remote</string>
+
+    <!-- Notification -->
+    <string name="channel_playback">Playback</string>
+    <string name="channel_playback_description">Controls VLC on your PC</string>
+    <string name="status_playing">VLC on PC</string>
+    <string name="status_paused">Paused · VLC on PC</string>
+    <string name="status_ended">Ended · VLC on PC</string>
+
+    <!-- Actions (buttons, notification, accessibility) -->
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_previous">Previous episode</string>
+    <string name="action_next">Next episode</string>
+    <string name="action_rewind_10">Back 10 seconds</string>
+    <string name="action_forward_10">Forward 10 seconds</string>
+    <string name="action_volume_down">Volume down</string>
+    <string name="action_volume_up">Volume up</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Connection -->
+    <string name="connection_connected">Connected · %1$s</string>
+    <string name="connection_connecting">Connecting to %1$s …</string>
+    <string name="connection_unreachable">%1$s unreachable</string>
+    <string name="connection_not_configured">Not set up</string>
+    <string name="error_wrong_password">Wrong password</string>
+    <string name="error_pc_unreachable">PC unreachable</string>
+    <string name="hint_unreachable">Is VLC running with the web interface enabled?\nAre PC and phone on the same Wi-Fi?</string>
+    <string name="hint_wrong_password">Check the password in the settings (gear icon at the top right).</string>
+    <string name="hint_not_configured">Tap the gear icon at the top right.</string>
+
+    <!-- Main screen and short messages -->
+    <string name="nothing_open">Nothing open</string>
+    <string name="message_nothing_open">No file is open in VLC right now</string>
+    <string name="message_no_next">No next episode in this folder</string>
+    <string name="message_no_previous">No previous episode in this folder</string>
+    <string name="message_vlc_not_responding">VLC is not responding</string>
+
+    <!-- Settings dialog -->
+    <string name="settings_title">Connection to VLC</string>
+    <string name="settings_host">IP address of the PC</string>
+    <string name="settings_host_placeholder">e.g. 192.168.178.20</string>
+    <string name="settings_port">Port</string>
+    <string name="settings_password">Password</string>
+    <string name="settings_auto_show">Show notification automatically</string>
+    <string name="settings_auto_show_summary">Checks every 15 minutes on Wi-Fi whether VLC has something open.</string>
+    <string name="settings_battery_exemption">Turn off battery optimization for the app (required so it may appear in the background)</string>
+    <string name="settings_vlc_setup">In VLC: Tools → Preferences → at the bottom “All” → Interface → Main interfaces → tick “Web”. Below that, under “Lua”, set the password. Then restart VLC.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>
